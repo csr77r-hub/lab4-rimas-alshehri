@@ -128,7 +128,7 @@ void main() {
                     "\n1-Triangle." +
                     "\n2-Rectangle." +
                     "\n3-Circle." +
-                    "\n4-exit -1. ");
+                    "\nIf you went exit enter -1. ");
 
             choice = input.nextInt();
 
